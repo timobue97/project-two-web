@@ -97,11 +97,11 @@ body {
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Project Two">
 <meta name="theme-color" content="#769004">
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png">
-<script>window.__safeInsets=function(){var p=document.getElementById('__safe_probe');if(!p){p=document.createElement('div');p.id='__safe_probe';p.style.cssText='position:fixed;left:0;top:0;width:0;height:0;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)';(document.body||document.documentElement).appendChild(p);}var c=getComputedStyle(p);return [c.paddingTop,c.paddingRight,c.paddingBottom,c.paddingLeft].map(function(v,i){return i===0?0:(parseFloat(v)||0);}).join(',');};</script>
+<script>window.__safeInsets=function(){var p=document.getElementById('__safe_probe');if(!p){p=document.createElement('div');p.id='__safe_probe';p.style.cssText='position:fixed;left:0;top:0;width:0;height:0;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)';(document.body||document.documentElement).appendChild(p);}var c=getComputedStyle(p);return [c.paddingTop,c.paddingRight,c.paddingBottom,c.paddingLeft].map(function(v){return parseFloat(v)||0;}).join(',');};</script>
 <script>(function(){var armed=false;function arm(){if(armed){return;}armed=true;history.pushState(null,'',location.href);}['pointerdown','keydown','touchstart'].forEach(function(e){window.addEventListener(e,arm,{passive:true});});window.addEventListener('popstate',function(){history.pushState(null,'',location.href);});})();</script>
 	</head>
 	<body>
@@ -121,7 +121,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":15301412,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":15301684,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
