@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797424428|44800172';
+const CACHE_VERSION = '1797515734|47031422';
 /** @type {string} */
 const CACHE_PREFIX = 'Project Two-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
